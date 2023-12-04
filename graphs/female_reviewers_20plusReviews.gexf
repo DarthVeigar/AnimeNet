@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <gexf xmlns="http://gexf.net/1.3" version="1.3" xmlns:viz="http://gexf.net/1.3/viz" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://gexf.net/1.3 http://gexf.net/1.3/gexf.xsd">
-  <meta lastmodifieddate="2023-11-30">
+  <meta lastmodifieddate="2023-12-04">
     <creator>Gephi 0.10.1</creator>
     <title></title>
     <description></description>
@@ -50,6 +50,19 @@
         <default>0</default>
       </attribute>
       <attribute id="giantcomponent" title="giantcomponent" type="integer"/>
+      <attribute id="modularity_class" title="Modularity Class" type="integer">
+        <default>0</default>
+      </attribute>
+      <attribute id="cluter-id" title="Cluter-ID" type="integer"/>
+      <attribute id="stat_inf_class" title="Inferred Class" type="integer">
+        <default>0</default>
+      </attribute>
+      <attribute id="clustering" title="Clustering Coefficient" type="double">
+        <default>0.0</default>
+      </attribute>
+      <attribute id="triangles" title="Number of triangles" type="integer">
+        <default>0</default>
+      </attribute>
     </attributes>
     <attributes class="edge" mode="static">
       <attribute id="uid" title="uid" type="integer"/>
@@ -79,10 +92,15 @@
           <attvalue for="degree" value="398"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="4"/>
+          <attvalue for="clustering" value="0.5913725490196079"/>
+          <attvalue for="triangles" value="754"/>
         </attvalues>
         <viz:size value="50.0"/>
-        <viz:position x="-968.23596" y="660.51917"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-838.5395" y="625.4587"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="shadowfireflame" label="shadowfireflame">
         <attvalues>
@@ -99,10 +117,15 @@
           <attvalue for="degree" value="308"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="1"/>
+          <attvalue for="clustering" value="0.6957026713124274"/>
+          <attvalue for="triangles" value="599"/>
         </attvalues>
         <viz:size value="9.700063"/>
-        <viz:position x="-646.87" y="899.20337"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-632.8653" y="778.21655"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="tinypinkghostie" label="tinypinkghostie">
         <attvalues>
@@ -121,10 +144,15 @@
           <attvalue for="degree" value="294"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="15"/>
+          <attvalue for="stat_inf_class" value="28"/>
+          <attvalue for="clustering" value="0.6638176638176638"/>
+          <attvalue for="triangles" value="233"/>
         </attvalues>
         <viz:size value="7.1454678"/>
-        <viz:position x="-63.656406" y="967.0399"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-259.60858" y="821.632"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="BabyGirl06301" label="BabyGirl06301">
         <attvalues>
@@ -143,10 +171,15 @@
           <attvalue for="degree" value="429"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="0"/>
+          <attvalue for="clustering" value="0.6018099547511312"/>
+          <attvalue for="triangles" value="798"/>
         </attvalues>
         <viz:size value="24.299143"/>
-        <viz:position x="-934.61414" y="1221.5999"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-817.02155" y="984.5503"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="Firechick12012" label="Firechick12012">
         <attvalues>
@@ -165,10 +198,15 @@
           <attvalue for="degree" value="267"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="3"/>
+          <attvalue for="clustering" value="0.6742532005689901"/>
+          <attvalue for="triangles" value="474"/>
         </attvalues>
         <viz:size value="10.267217"/>
-        <viz:position x="-1462.676" y="1066.3956"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1154.9811" y="885.21967"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="kitten320" label="kitten320">
         <attvalues>
@@ -187,10 +225,15 @@
           <attvalue for="degree" value="249"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="19"/>
+          <attvalue for="clustering" value="0.6875"/>
+          <attvalue for="triangles" value="341"/>
         </attvalues>
         <viz:size value="6.358427"/>
-        <viz:position x="-1528.359" y="519.76855"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1197.0182" y="535.3783"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="lakshika" label="lakshika">
         <attvalues>
@@ -209,10 +252,15 @@
           <attvalue for="degree" value="283"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="25"/>
+          <attvalue for="clustering" value="0.653968253968254"/>
+          <attvalue for="triangles" value="412"/>
         </attvalues>
         <viz:size value="12.067995"/>
-        <viz:position x="-982.9436" y="244.88007"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-847.9524" y="359.44968"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="Duckielover151" label="Duckielover151">
         <attvalues>
@@ -231,10 +279,15 @@
           <attvalue for="degree" value="247"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="11"/>
+          <attvalue for="clustering" value="0.7777777777777778"/>
+          <attvalue for="triangles" value="273"/>
         </attvalues>
         <viz:size value="3.5724323"/>
-        <viz:position x="-530.9098" y="669.43604"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-558.6507" y="631.16547"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="KyasutoNaito" label="KyasutoNaito">
         <attvalues>
@@ -251,10 +304,15 @@
           <attvalue for="degree" value="330"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="6"/>
+          <attvalue for="clustering" value="0.6921921921921922"/>
+          <attvalue for="triangles" value="461"/>
         </attvalues>
         <viz:size value="8.0908575"/>
-        <viz:position x="-716.8041" y="1111.9648"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-677.6231" y="914.384"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="tentacle_raep" label="tentacle_raep">
         <attvalues>
@@ -271,10 +329,15 @@
           <attvalue for="degree" value="221"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="16"/>
+          <attvalue for="stat_inf_class" value="10"/>
+          <attvalue for="clustering" value="0.6551724137931034"/>
+          <attvalue for="triangles" value="266"/>
         </attvalues>
         <viz:size value="8.372297"/>
-        <viz:position x="-1060.3202" y="-12.54485"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-897.4734" y="194.69772"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="#NAME?" label="#NAME?">
         <attvalues>
@@ -293,10 +356,15 @@
           <attvalue for="degree" value="408"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="14"/>
+          <attvalue for="clustering" value="0.6071428571428571"/>
+          <attvalue for="triangles" value="714"/>
         </attvalues>
         <viz:size value="23.096996"/>
-        <viz:position x="-1122.1624" y="919.7913"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-937.05237" y="791.3929"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="Hachiko75" label="Hachiko75">
         <attvalues>
@@ -313,10 +381,15 @@
           <attvalue for="degree" value="213"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="23"/>
+          <attvalue for="stat_inf_class" value="20"/>
+          <attvalue for="clustering" value="0.6814516129032258"/>
+          <attvalue for="triangles" value="338"/>
         </attvalues>
         <viz:size value="7.358327"/>
-        <viz:position x="-690.9639" y="664.3605"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-661.0854" y="627.9172"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="Caraniel" label="Caraniel">
         <attvalues>
@@ -333,10 +406,15 @@
           <attvalue for="degree" value="184"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="10"/>
+          <attvalue for="stat_inf_class" value="13"/>
+          <attvalue for="clustering" value="0.7251461988304093"/>
+          <attvalue for="triangles" value="124"/>
         </attvalues>
         <viz:size value="2.6420045"/>
-        <viz:position x="-243.83156" y="196.81932"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-374.9207" y="328.6908"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="EggheadLuna" label="EggheadLuna">
         <attvalues>
@@ -355,10 +433,15 @@
           <attvalue for="degree" value="331"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="17"/>
+          <attvalue for="clustering" value="0.6005398110661269"/>
+          <attvalue for="triangles" value="445"/>
         </attvalues>
         <viz:size value="15.929575"/>
-        <viz:position x="-228.82303" y="586.4959"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-365.31522" y="578.0838"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="Rabb2t" label="Rabb2t">
         <attvalues>
@@ -377,10 +460,15 @@
           <attvalue for="degree" value="387"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="2"/>
+          <attvalue for="clustering" value="0.6102564102564103"/>
+          <attvalue for="triangles" value="476"/>
         </attvalues>
         <viz:size value="15.676163"/>
-        <viz:position x="-718.3904" y="1495.0134"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-678.6383" y="1159.535"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="jet2r0cks" label="jet2r0cks">
         <attvalues>
@@ -397,10 +485,15 @@
           <attvalue for="degree" value="306"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="9"/>
+          <attvalue for="clustering" value="0.65"/>
+          <attvalue for="triangles" value="507"/>
         </attvalues>
         <viz:size value="12.45233"/>
-        <viz:position x="-839.59735" y="425.97937"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-756.21075" y="475.35324"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="Venneh" label="Venneh">
         <attvalues>
@@ -419,10 +512,15 @@
           <attvalue for="degree" value="311"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="15"/>
+          <attvalue for="clustering" value="0.6639676113360324"/>
+          <attvalue for="triangles" value="492"/>
         </attvalues>
         <viz:size value="11.054848"/>
-        <viz:position x="-676.27997" y="383.07947"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-651.6876" y="447.89728"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="mrsKWON" label="mrsKWON">
         <attvalues>
@@ -441,10 +539,15 @@
           <attvalue for="degree" value="377"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="5"/>
+          <attvalue for="clustering" value="0.6117021276595744"/>
+          <attvalue for="triangles" value="690"/>
         </attvalues>
         <viz:size value="18.778465"/>
-        <viz:position x="-1314.4237" y="782.5725"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1060.0996" y="703.5728"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="LeaOotori" label="LeaOotori">
         <attvalues>
@@ -463,10 +566,15 @@
           <attvalue for="degree" value="269"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="7"/>
+          <attvalue for="clustering" value="0.6538908246225319"/>
+          <attvalue for="triangles" value="563"/>
         </attvalues>
         <viz:size value="15.797546"/>
-        <viz:position x="-1222.9882" y="1172.3337"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1001.5809" y="953.02"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="VegetaOver9000" label="VegetaOver9000">
         <attvalues>
@@ -483,10 +591,15 @@
           <attvalue for="degree" value="341"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="27"/>
+          <attvalue for="clustering" value="0.6154589371980677"/>
+          <attvalue for="triangles" value="637"/>
         </attvalues>
         <viz:size value="21.594843"/>
-        <viz:position x="-947.8014" y="1003.84796"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-825.46136" y="845.18915"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="Wasshio" label="Wasshio">
         <attvalues>
@@ -505,10 +618,15 @@
           <attvalue for="degree" value="250"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="19"/>
+          <attvalue for="clustering" value="0.7804232804232805"/>
+          <attvalue for="triangles" value="295"/>
         </attvalues>
         <viz:size value="3.9253857"/>
-        <viz:position x="-1303.7881" y="2039.1053"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1053.2928" y="1507.7538"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="animegirlism" label="animegirlism">
         <attvalues>
@@ -527,10 +645,15 @@
           <attvalue for="degree" value="374"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="22"/>
+          <attvalue for="clustering" value="0.6595959595959596"/>
+          <attvalue for="triangles" value="653"/>
         </attvalues>
         <viz:size value="13.268453"/>
-        <viz:position x="-1205.4393" y="1411.072"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-990.3497" y="1105.8125"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="NewbieJun" label="NewbieJun">
         <attvalues>
@@ -549,10 +672,15 @@
           <attvalue for="degree" value="158"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="8"/>
+          <attvalue for="stat_inf_class" value="24"/>
+          <attvalue for="clustering" value="0.8431372549019608"/>
+          <attvalue for="triangles" value="129"/>
         </attvalues>
         <viz:size value="1.661495"/>
-        <viz:position x="-969.79956" y="2114.8557"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-839.54016" y="1556.2341"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="HidamariSeashore" label="HidamariSeashore">
         <attvalues>
@@ -571,10 +699,15 @@
           <attvalue for="degree" value="305"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="25"/>
+          <attvalue for="clustering" value="0.7630252100840336"/>
+          <attvalue for="triangles" value="454"/>
         </attvalues>
         <viz:size value="5.225748"/>
-        <viz:position x="-700.09357" y="1764.3373"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-666.92834" y="1331.9022"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="Utsusemi1" label="Utsusemi1">
         <attvalues>
@@ -591,10 +724,15 @@
           <attvalue for="degree" value="284"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="26"/>
+          <attvalue for="clustering" value="0.6396396396396397"/>
+          <attvalue for="triangles" value="426"/>
         </attvalues>
         <viz:size value="12.387026"/>
-        <viz:position x="-1026.174" y="1535.2473"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-875.6198" y="1185.2847"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="Stormy_77" label="Stormy_77">
         <attvalues>
@@ -611,10 +749,15 @@
           <attvalue for="degree" value="94"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="3"/>
+          <attvalue for="stat_inf_class" value="10"/>
+          <attvalue for="clustering" value="0.6785714285714286"/>
+          <attvalue for="triangles" value="19"/>
         </attvalues>
         <viz:size value="1.5016309"/>
-        <viz:position x="-1044.1427" y="-470.15393"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-887.1198" y="-98.17208"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="Its-Maki-kun" label="Its-Maki-kun">
         <attvalues>
@@ -633,10 +776,15 @@
           <attvalue for="degree" value="293"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="22"/>
+          <attvalue for="stat_inf_class" value="16"/>
+          <attvalue for="clustering" value="0.7118226600985221"/>
+          <attvalue for="triangles" value="289"/>
         </attvalues>
         <viz:size value="6.172328"/>
-        <viz:position x="-385.98672" y="1506.6127"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-465.89996" y="1166.9585"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="DarkRavie" label="DarkRavie">
         <attvalues>
@@ -653,10 +801,15 @@
           <attvalue for="degree" value="166"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="17"/>
+          <attvalue for="stat_inf_class" value="8"/>
+          <attvalue for="clustering" value="0.7608695652173914"/>
+          <attvalue for="triangles" value="210"/>
         </attvalues>
         <viz:size value="3.7260456"/>
-        <viz:position x="-606.2038" y="138.72745"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-606.8389" y="291.512"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="Raggadish" label="Raggadish">
         <attvalues>
@@ -675,10 +828,15 @@
           <attvalue for="degree" value="279"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="21"/>
+          <attvalue for="stat_inf_class" value="28"/>
+          <attvalue for="clustering" value="0.6528735632183909"/>
+          <attvalue for="triangles" value="284"/>
         </attvalues>
         <viz:size value="8.452735"/>
-        <viz:position x="-199.24194" y="1138.3419"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-346.38333" y="931.26526"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="Queen_Stars" label="Queen_Stars">
         <attvalues>
@@ -695,10 +853,15 @@
           <attvalue for="degree" value="247"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="21"/>
+          <attvalue for="clustering" value="0.7137096774193549"/>
+          <attvalue for="triangles" value="354"/>
         </attvalues>
         <viz:size value="7.4385324"/>
-        <viz:position x="-1455.0776" y="269.80185"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1150.1182" y="375.39963"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="nanakox21" label="nanakox21">
         <attvalues>
@@ -715,10 +878,15 @@
           <attvalue for="degree" value="261"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="20"/>
+          <attvalue for="stat_inf_class" value="12"/>
+          <attvalue for="clustering" value="0.7241379310344828"/>
+          <attvalue for="triangles" value="294"/>
         </attvalues>
         <viz:size value="5.858846"/>
-        <viz:position x="-102.18394" y="1396.6144"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-284.2662" y="1096.5597"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="Demi_V" label="Demi_V">
         <attvalues>
@@ -737,10 +905,15 @@
           <attvalue for="degree" value="296"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="3"/>
+          <attvalue for="clustering" value="0.6512820512820513"/>
+          <attvalue for="triangles" value="508"/>
         </attvalues>
         <viz:size value="13.106407"/>
-        <viz:position x="-1808.7637" y="1231.9523"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1376.4772" y="991.1759"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="movoning" label="movoning">
         <attvalues>
@@ -759,10 +932,15 @@
           <attvalue for="degree" value="183"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="11"/>
+          <attvalue for="stat_inf_class" value="13"/>
+          <attvalue for="clustering" value="0.6684210526315789"/>
+          <attvalue for="triangles" value="127"/>
         </attvalues>
         <viz:size value="3.3379476"/>
-        <viz:position x="-1938.9667" y="467.82065"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1459.8071" y="502.13165"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="lovelydeath" label="lovelydeath">
         <attvalues>
@@ -781,10 +959,15 @@
           <attvalue for="degree" value="170"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="18"/>
+          <attvalue for="stat_inf_class" value="10"/>
+          <attvalue for="clustering" value="0.7107692307692308"/>
+          <attvalue for="triangles" value="231"/>
         </attvalues>
         <viz:size value="4.2148805"/>
-        <viz:position x="-1787.8298" y="211.61919"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1363.0796" y="338.16272"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="Nadimi" label="Nadimi">
         <attvalues>
@@ -803,10 +986,15 @@
           <attvalue for="degree" value="274"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="6"/>
+          <attvalue for="clustering" value="0.7111111111111111"/>
+          <attvalue for="triangles" value="448"/>
         </attvalues>
         <viz:size value="7.2734995"/>
-        <viz:position x="-565.6941" y="1336.0322"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-580.91266" y="1057.787"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="NalarueAni" label="NalarueAni">
         <attvalues>
@@ -823,10 +1011,15 @@
           <attvalue for="degree" value="222"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="12"/>
+          <attvalue for="clustering" value="0.7517241379310344"/>
+          <attvalue for="triangles" value="327"/>
         </attvalues>
         <viz:size value="4.66859"/>
-        <viz:position x="-404.29623" y="915.6209"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-477.61807" y="788.7238"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="platinumSKIES" label="platinumSKIES">
         <attvalues>
@@ -845,10 +1038,15 @@
           <attvalue for="degree" value="160"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="4"/>
+          <attvalue for="stat_inf_class" value="23"/>
+          <attvalue for="clustering" value="0.7056277056277056"/>
+          <attvalue for="triangles" value="163"/>
         </attvalues>
         <viz:size value="3.5243437"/>
-        <viz:position x="-2302.26" y="852.36884"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1692.315" y="748.2425"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="Skadi" label="Skadi">
         <attvalues>
@@ -865,10 +1063,15 @@
           <attvalue for="degree" value="200"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="13"/>
+          <attvalue for="stat_inf_class" value="13"/>
+          <attvalue for="clustering" value="0.6739130434782609"/>
+          <attvalue for="triangles" value="186"/>
         </attvalues>
         <viz:size value="4.2024508"/>
-        <viz:position x="-1800.858" y="953.6164"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1371.4176" y="813.04095"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="Angry_Anime_Nerd" label="Angry_Anime_Nerd">
         <attvalues>
@@ -887,10 +1090,15 @@
           <attvalue for="degree" value="287"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="12"/>
+          <attvalue for="stat_inf_class" value="8"/>
+          <attvalue for="clustering" value="0.6009852216748769"/>
+          <attvalue for="triangles" value="244"/>
         </attvalues>
         <viz:size value="8.764063"/>
-        <viz:position x="-407.13275" y="397.03665"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-479.43344" y="456.8299"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="SanaeK10" label="SanaeK10">
         <attvalues>
@@ -909,10 +1117,15 @@
           <attvalue for="degree" value="321"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="11"/>
+          <attvalue for="clustering" value="0.6412698412698413"/>
+          <attvalue for="triangles" value="404"/>
         </attvalues>
         <viz:size value="11.530976"/>
-        <viz:position x="-916.14154" y="1794.4617"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-805.19904" y="1351.182"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="ProfaneValkyrie" label="ProfaneValkyrie">
         <attvalues>
@@ -931,10 +1144,15 @@
           <attvalue for="degree" value="186"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="7"/>
+          <attvalue for="clustering" value="0.8184615384615385"/>
+          <attvalue for="triangles" value="266"/>
         </attvalues>
         <viz:size value="2.806313"/>
-        <viz:position x="-2055.7397" y="1305.6725"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1534.542" y="1038.3568"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="isahbellah" label="isahbellah">
         <attvalues>
@@ -953,10 +1171,15 @@
           <attvalue for="degree" value="314"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="16"/>
+          <attvalue for="clustering" value="0.6353535353535353"/>
+          <attvalue for="triangles" value="629"/>
         </attvalues>
         <viz:size value="16.745197"/>
-        <viz:position x="-489.02612" y="1148.1235"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-531.8452" y="937.5255"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="starshinesMonet" label="starshinesMonet">
         <attvalues>
@@ -975,10 +1198,15 @@
           <attvalue for="degree" value="149"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="9"/>
+          <attvalue for="stat_inf_class" value="17"/>
+          <attvalue for="clustering" value="0.6210526315789474"/>
+          <attvalue for="triangles" value="118"/>
         </attvalues>
         <viz:size value="5.2326927"/>
-        <viz:position x="-688.2889" y="-161.60065"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-659.37335" y="99.30202"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="CecaniahCorabele" label="CecaniahCorabele">
         <attvalues>
@@ -995,10 +1223,15 @@
           <attvalue for="degree" value="297"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="25"/>
+          <attvalue for="stat_inf_class" value="18"/>
+          <attvalue for="clustering" value="0.6588235294117647"/>
+          <attvalue for="triangles" value="392"/>
         </attvalues>
         <viz:size value="9.019509"/>
-        <viz:position x="-1563.0635" y="1744.0138"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1219.2291" y="1318.8953"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="Romie-chan" label="Romie-chan">
         <attvalues>
@@ -1017,10 +1250,15 @@
           <attvalue for="degree" value="150"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="14"/>
+          <attvalue for="stat_inf_class" value="15"/>
+          <attvalue for="clustering" value="0.7575757575757576"/>
+          <attvalue for="triangles" value="175"/>
         </attvalues>
         <viz:size value="2.8118758"/>
-        <viz:position x="-1416.4468" y="0.48846906"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1125.3944" y="203.03905"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="BBHood22" label="BBHood22">
         <attvalues>
@@ -1037,10 +1275,15 @@
           <attvalue for="degree" value="200"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="19"/>
+          <attvalue for="stat_inf_class" value="9"/>
+          <attvalue for="clustering" value="0.6894586894586895"/>
+          <attvalue for="triangles" value="242"/>
         </attvalues>
         <viz:size value="6.802558"/>
-        <viz:position x="-1766.2971" y="631.1345"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1349.2987" y="606.6525"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="AmyWatkinson" label="AmyWatkinson">
         <attvalues>
@@ -1059,10 +1302,15 @@
           <attvalue for="degree" value="258"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="1"/>
+          <attvalue for="clustering" value="0.6921921921921922"/>
+          <attvalue for="triangles" value="461"/>
         </attvalues>
         <viz:size value="8.630228"/>
-        <viz:position x="-1607.1987" y="830.7341"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1247.4756" y="734.39624"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="sepid_96" label="sepid_96">
         <attvalues>
@@ -1081,10 +1329,15 @@
           <attvalue for="degree" value="282"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="21"/>
+          <attvalue for="clustering" value="0.7580645161290323"/>
+          <attvalue for="triangles" value="376"/>
         </attvalues>
         <viz:size value="6.4612913"/>
-        <viz:position x="-484.9713" y="1701.1497"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-529.2501" y="1291.4623"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="Jersie" label="Jersie">
         <attvalues>
@@ -1103,10 +1356,15 @@
           <attvalue for="degree" value="279"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="20"/>
+          <attvalue for="clustering" value="0.7237903225806451"/>
+          <attvalue for="triangles" value="359"/>
         </attvalues>
         <viz:size value="5.662892"/>
-        <viz:position x="-1182.8542" y="1833.6843"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-975.89514" y="1376.2844"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="Pahatar" label="Pahatar">
         <attvalues>
@@ -1125,10 +1383,15 @@
           <attvalue for="degree" value="308"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="2"/>
+          <attvalue for="clustering" value="0.6777408637873754"/>
+          <attvalue for="triangles" value="612"/>
         </attvalues>
         <viz:size value="11.203801"/>
-        <viz:position x="-1221.4836" y="545.4033"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1000.618" y="551.78455"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="DanteMustDie8907" label="DanteMustDie8907">
         <attvalues>
@@ -1145,10 +1408,15 @@
           <attvalue for="degree" value="299"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="23"/>
+          <attvalue for="clustering" value="0.7182795698924731"/>
+          <attvalue for="triangles" value="334"/>
         </attvalues>
         <viz:size value="6.043008"/>
-        <viz:position x="-1534.7672" y="1312.45"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1201.1195" y="1042.6945"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="jyagan0" label="jyagan0">
         <attvalues>
@@ -1165,10 +1433,15 @@
           <attvalue for="degree" value="165"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="5"/>
+          <attvalue for="stat_inf_class" value="8"/>
+          <attvalue for="clustering" value="0.6538461538461539"/>
+          <attvalue for="triangles" value="51"/>
         </attvalues>
         <viz:size value="2.6041145"/>
-        <viz:position x="-494.21646" y="-110.630875"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-535.167" y="131.92267"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="kassnicxo" label="kassnicxo">
         <attvalues>
@@ -1187,10 +1460,15 @@
           <attvalue for="degree" value="305"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="24"/>
+          <attvalue for="clustering" value="0.7095238095238096"/>
+          <attvalue for="triangles" value="447"/>
         </attvalues>
         <viz:size value="7.533327"/>
-        <viz:position x="-1569.5703" y="1542.641"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1223.3936" y="1190.0167"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="herlegacys" label="herlegacys">
         <attvalues>
@@ -1207,10 +1485,15 @@
           <attvalue for="degree" value="161"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="7"/>
+          <attvalue for="stat_inf_class" value="26"/>
+          <attvalue for="clustering" value="0.6617647058823529"/>
+          <attvalue for="triangles" value="90"/>
         </attvalues>
         <viz:size value="7.2305536"/>
-        <viz:position x="-1973.185" y="1821.4"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1481.7069" y="1368.4225"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="Yuu_Masuhara" label="Yuu_Masuhara">
         <attvalues>
@@ -1229,10 +1512,15 @@
           <attvalue for="degree" value="296"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="22"/>
+          <attvalue for="clustering" value="0.774712643678161"/>
+          <attvalue for="triangles" value="337"/>
         </attvalues>
         <viz:size value="4.0302753"/>
-        <viz:position x="-1361.2101" y="1661.2123"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1090.043" y="1265.9022"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="Yemi_Hikari" label="Yemi_Hikari">
         <attvalues>
@@ -1249,10 +1537,15 @@
           <attvalue for="degree" value="239"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="2"/>
+          <attvalue for="cluter-id" value="24"/>
+          <attvalue for="stat_inf_class" value="18"/>
+          <attvalue for="clustering" value="0.7007575757575758"/>
+          <attvalue for="triangles" value="370"/>
         </attvalues>
         <viz:size value="6.5667057"/>
-        <viz:position x="-1987.8433" y="838.4736"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1491.0881" y="739.34955"/>
+        <viz:color r="104" g="173" b="54"/>
       </node>
       <node id="forster82" label="forster82">
         <attvalues>
@@ -1269,10 +1562,15 @@
           <attvalue for="degree" value="187"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="6"/>
+          <attvalue for="stat_inf_class" value="28"/>
+          <attvalue for="clustering" value="0.7564102564102564"/>
+          <attvalue for="triangles" value="59"/>
         </attvalues>
         <viz:size value="1.7787993"/>
-        <viz:position x="-251.8032" y="1861.4585"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-380.02252" y="1394.0599"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="JiangHaoyi1979" label="JiangHaoyi1979">
         <attvalues>
@@ -1291,10 +1589,15 @@
           <attvalue for="degree" value="142"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="0"/>
+          <attvalue for="cluter-id" value="2"/>
+          <attvalue for="stat_inf_class" value="28"/>
+          <attvalue for="clustering" value="0.8909090909090909"/>
+          <attvalue for="triangles" value="49"/>
         </attvalues>
         <viz:size value="1.2393022"/>
-        <viz:position x="-199.79858" y="1670.7273"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-346.73956" y="1271.992"/>
+        <viz:color r="210" g="124" b="206"/>
       </node>
       <node id="Falara" label="Falara">
         <attvalues>
@@ -1313,10 +1616,15 @@
           <attvalue for="degree" value="15"/>
           <attvalue for="componentnumber" value="0"/>
           <attvalue for="giantcomponent" value="0"/>
+          <attvalue for="modularity_class" value="1"/>
+          <attvalue for="cluter-id" value="0"/>
+          <attvalue for="stat_inf_class" value="26"/>
+          <attvalue for="clustering" value="0.0"/>
+          <attvalue for="triangles" value="0"/>
         </attvalues>
         <viz:size value="1.0346973"/>
-        <viz:position x="-2580.8396" y="1846.3068"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="-1870.606" y="1384.3628"/>
+        <viz:color r="255" g="116" b="62"/>
       </node>
       <node id="CrustyRolls" label="CrustyRolls">
         <attvalues>
@@ -1335,10 +1643,15 @@
           <attvalue for="degree" value="0"/>
           <attvalue for="componentnumber" value="1"/>
           <attvalue for="giantcomponent" value="1"/>
+          <attvalue for="modularity_class" value="3"/>
+          <attvalue for="cluter-id" value="1"/>
+          <attvalue for="stat_inf_class" value="29"/>
+          <attvalue for="clustering" value="0.0"/>
+          <attvalue for="triangles" value="0"/>
         </attvalues>
         <viz:size value="1.0"/>
-        <viz:position x="25781.25" y="-24218.75"/>
-        <viz:color r="249" g="119" b="67"/>
+        <viz:position x="16281.132" y="-15297.274"/>
+        <viz:color r="0" g="183" b="218"/>
       </node>
     </nodes>
     <edges>
